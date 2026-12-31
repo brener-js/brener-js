@@ -4,7 +4,9 @@
 
 I bridge Figma and engineering to deliver corporate web platforms, B2B systems, and conversion-focused digital products with agility and quality, making handoffs smoother to reduce rework.
 
-[![Portfolio](https://img.shields.io/badge/Portfolio-portfolio--brener--s.vercel.app-111111?style=for-the-badge&logo=vercel&logoColor=white)](https://portfolio-brener-s.vercel.app/) [![Email](https://img.shields.io/badge/Email-eubrenersilva@gmail.com-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:eubrenersilva@gmail.com) [![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/brener-silva/)
+[![Portfolio](https://img.shields.io/badge/Portfolio-000000?style=for-the-badge&logo=vercel&logoColor=white)](https://portfolio-brener-s.vercel.app/)
+[![Email](https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:eubrenersilva@gmail.com)
+[![LinkedIn](https://custom-icon-badges.demolab.com/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin-white&logoColor=white)](https://www.linkedin.com/in/brener-silva/)
 
 ---
 
